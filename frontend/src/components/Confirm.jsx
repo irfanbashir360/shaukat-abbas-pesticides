@@ -35,7 +35,7 @@ export function ConfirmProvider({ children }) {
         border: '1px solid #e2e8f0',
         animation: 'sapFadeUp 0.18s ease both',
       }}>
-        <p style={{ fontSize: '15px', fontWeight: 500, color: '#0f172a', lineHeight: 1.5, marginBottom: dlg.type === 'prompt' ? '14px' : '22px' }}>
+        <p style={{ fontSize: '15px', fontWeight: 500, color: 'var(--text-primary)', lineHeight: 1.5, marginBottom: dlg.type === 'prompt' ? '14px' : '22px' }}>
           {dlg.message}
         </p>
         {dlg.type === 'prompt' && (
@@ -45,12 +45,12 @@ export function ConfirmProvider({ children }) {
               width: '100%', padding: '9px 12px',
               border: '1.5px solid #e2e8f0', borderRadius: '8px',
               fontSize: '14px', outline: 'none', marginBottom: '18px',
-              fontFamily: 'inherit', color: '#0f172a', boxSizing: 'border-box',
+              fontFamily: 'inherit', color: 'var(--text-primary)', boxSizing: 'border-box',
             }}
             value={dlg.val}
             onChange={e => setDlg(d => ({ ...d, val: e.target.value }))}
             onKeyDown={e => { if (e.key === 'Enter') finish(dlg.val || null) }}
-            onFocus={e => { e.target.style.borderColor = '#2563eb' }}
+            onFocus={e => { e.target.style.borderColor = 'var(--accent)' }}
             onBlur={e => { e.target.style.borderColor = '#e2e8f0' }}
           />
         )}
@@ -59,11 +59,11 @@ export function ConfirmProvider({ children }) {
             padding: '8px 20px', borderRadius: '8px',
             border: '1.5px solid #e2e8f0', background: 'transparent',
             cursor: 'pointer', fontSize: '14px', fontWeight: 600,
-            color: '#0f172a', fontFamily: 'inherit',
+            color: 'var(--text-primary)', fontFamily: 'inherit',
           }}>Cancel</button>
           <button onClick={() => finish(dlg.type === 'prompt' ? (dlg.val || null) : true)} style={{
             padding: '8px 20px', borderRadius: '8px',
-            border: 'none', background: '#2563eb',
+            border: 'none', background: 'var(--accent)',
             color: '#fff', cursor: 'pointer',
             fontSize: '14px', fontWeight: 600, fontFamily: 'inherit',
           }}>Confirm</button>

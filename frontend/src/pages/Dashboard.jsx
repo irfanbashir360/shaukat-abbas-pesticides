@@ -22,7 +22,7 @@ function AlertRow({ inv, onView, onDismiss, dateLabel, dateValue }) {
   return (
     <div style={{
       display: 'flex', alignItems: 'center', justifyContent: 'space-between',
-      padding: '10px 0', borderBottom: '1px solid rgba(255,255,255,0.05)',
+      padding: '10px 0', borderBottom: '1px solid rgba(0,0,0,0.06)',
     }}>
       <div>
         <span style={{ fontSize: '14px', fontWeight: 600, color: 'var(--text-primary)' }}>{inv.invoice_number}</span>
@@ -60,8 +60,8 @@ export default function Dashboard() {
     }),
     datasets: [{
       data: (data.daily_sales || []).map(p => p.total),
-      borderColor: '#3b82f6',
-      backgroundColor: 'rgba(59,130,246,0.08)',
+      borderColor: 'var(--accent)',
+      backgroundColor: 'rgba(22,163,74,0.08)',
       fill: true,
       tension: 0.35,
       pointRadius: 0,
@@ -74,10 +74,10 @@ export default function Dashboard() {
     responsive: true,
     maintainAspectRatio: false,
     plugins: { legend: { display: false }, tooltip: {
-      backgroundColor: '#1e293b',
+      backgroundColor: '#1f2937',
       titleColor: '#94a3b8',
       bodyColor: '#f8fafc',
-      borderColor: '#2d3f55',
+      borderColor: '#d1d5db',
       borderWidth: 1,
       callbacks: {
         label: ctx => `PKR ${Number(ctx.parsed.y).toLocaleString()}`,
@@ -90,7 +90,7 @@ export default function Dashboard() {
         border: { display: false },
       },
       y: {
-        grid: { color: 'rgba(255,255,255,0.04)', drawBorder: false },
+        grid: { color: 'rgba(0,0,0,0.06)', drawBorder: false },
         ticks: {
           color: '#64748b', font: { size: 11 },
           callback: v => v >= 1000 ? (v / 1000).toFixed(0) + 'K' : v,
@@ -171,7 +171,7 @@ export default function Dashboard() {
           {data.low_stock_products.map(p => (
             <div key={p.id} style={{
               display: 'flex', alignItems: 'center', justifyContent: 'space-between',
-              padding: '9px 0', borderBottom: '1px solid rgba(255,255,255,0.05)',
+              padding: '9px 0', borderBottom: '1px solid rgba(0,0,0,0.06)',
             }}>
               <div>
                 <span style={{ fontWeight: 600, fontSize: '14px', color: 'var(--text-primary)' }}>{p.name}</span>

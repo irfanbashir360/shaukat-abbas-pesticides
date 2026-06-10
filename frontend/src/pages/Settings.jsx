@@ -29,8 +29,8 @@ function tabStyle(active) {
     cursor: 'pointer',
     fontWeight: 600,
     fontSize: '14.5px',
-    color: active ? '#0f172a' : '#64748b',
-    borderBottom: active ? '2px solid #2563eb' : '2px solid transparent',
+    color: active ? 'var(--text-primary)' : '#64748b',
+    borderBottom: active ? '2px solid var(--accent)' : '2px solid transparent',
     marginBottom: '-2px',
     transition: 'color 0.15s',
   }
@@ -219,7 +219,7 @@ export default function Settings() {
               type="file"
               accept="image/*"
               onChange={handleLogoChange}
-              style={{ display: 'block', marginTop: '8px', fontSize: '13.5px', color: '#0f172a' }}
+              style={{ display: 'block', marginTop: '8px', fontSize: '13.5px', color: 'var(--text-primary)' }}
             />
             <div style={{ fontSize: '11.5px', color: '#64748b', marginTop: '5px' }}>
               Recommended: PNG or SVG, transparent background
@@ -396,7 +396,7 @@ export default function Settings() {
                 gap: '16px',
                 flexWrap: 'wrap',
               }}>
-                <span style={{ color: '#0f172a', fontWeight: 500, fontSize: '14px' }}>
+                <span style={{ color: 'var(--text-primary)', fontWeight: 500, fontSize: '14px' }}>
                   Backup restored. Please refresh.
                 </span>
                 <button
@@ -413,7 +413,7 @@ export default function Settings() {
                     type="file"
                     accept=".zip"
                     onChange={e => setRestoreFile(e.target.files[0] || null)}
-                    style={{ display: 'block', fontSize: '13.5px', color: '#0f172a' }}
+                    style={{ display: 'block', fontSize: '13.5px', color: 'var(--text-primary)' }}
                   />
                 </div>
                 <button

@@ -6,7 +6,7 @@ const th = {
 }
 const td = {
   padding: '10px 12px', borderBottom: '1px solid rgba(0,0,0,0.05)',
-  fontSize: '14px', color: '#0f172a', verticalAlign: 'middle',
+  fontSize: '14px', color: 'var(--text-primary)', verticalAlign: 'middle',
 }
 
 export default function LineItemsTable({ items, products, onChange, onAdd, onRemove }) {
@@ -30,7 +30,7 @@ export default function LineItemsTable({ items, products, onChange, onAdd, onRem
                   style={{
                     width: '100%', padding: '7px 10px',
                     border: '1.5px solid #e2e8f0', borderRadius: '7px',
-                    fontSize: '14px', background: '#fff', color: '#0f172a',
+                    fontSize: '14px', background: 'var(--bg-base)', color: 'var(--text-primary)',
                     outline: 'none', fontFamily: 'inherit',
                   }}
                   value={item.product_id}
@@ -48,7 +48,7 @@ export default function LineItemsTable({ items, products, onChange, onAdd, onRem
                   style={{
                     width: '100%', padding: '7px 10px',
                     border: '1.5px solid #e2e8f0', borderRadius: '7px',
-                    fontSize: '14px', background: '#fff', color: '#0f172a',
+                    fontSize: '14px', background: 'var(--bg-base)', color: 'var(--text-primary)',
                     outline: 'none', fontFamily: 'inherit',
                   }}
                   value={item.quantity}
@@ -61,14 +61,14 @@ export default function LineItemsTable({ items, products, onChange, onAdd, onRem
                   style={{
                     width: '100%', padding: '7px 10px',
                     border: '1.5px solid #e2e8f0', borderRadius: '7px',
-                    fontSize: '14px', background: '#fff', color: '#0f172a',
+                    fontSize: '14px', background: 'var(--bg-base)', color: 'var(--text-primary)',
                     outline: 'none', fontFamily: 'inherit',
                   }}
                   value={item.unit_price}
                   onChange={e => onChange(idx, 'unit_price', parseFloat(e.target.value) || 0)}
                 />
               </td>
-              <td style={{ ...td, textAlign: 'right', fontWeight: 600, color: '#2563eb' }}>
+              <td style={{ ...td, textAlign: 'right', fontWeight: 600, color: 'var(--accent)' }}>
                 PKR {(item.quantity * item.unit_price).toFixed(0)}
               </td>
               <td style={{ ...td, textAlign: 'center', padding: '10px 8px' }}>
@@ -92,7 +92,7 @@ export default function LineItemsTable({ items, products, onChange, onAdd, onRem
           onClick={onAdd}
           style={{
             background: 'none', border: 'none', cursor: 'pointer',
-            fontSize: '13px', fontWeight: 600, color: '#2563eb',
+            fontSize: '13px', fontWeight: 600, color: 'var(--accent)',
             padding: 0, fontFamily: 'inherit',
           }}
         >

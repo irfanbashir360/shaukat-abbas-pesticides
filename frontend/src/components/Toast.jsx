@@ -21,7 +21,7 @@ export function ToastProvider({ children }) {
       }}>
         {toasts.map(t => (
           <div key={t.id} style={{
-            background: t.type === 'error' ? '#dc2626' : '#1e293b',
+            background: t.type === 'error' ? '#dc2626' : '#1f2937',
             color: '#fff',
             padding: '13px 20px',
             borderRadius: '10px',

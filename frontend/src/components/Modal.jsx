@@ -39,7 +39,7 @@ export default function Modal({ title, onClose, children, size = 'md' }) {
               {title}
             </h2>
             <button onClick={onClose} style={{
-              background: 'rgba(255,255,255,0.07)', border: 'none',
+              background: 'rgba(0,0,0,0.04)', border: 'none',
               width: '30px', height: '30px', borderRadius: '50%',
               cursor: 'pointer', fontSize: '20px', color: 'var(--text-muted)',
               display: 'flex', alignItems: 'center', justifyContent: 'center',
