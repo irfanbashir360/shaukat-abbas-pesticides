@@ -60,7 +60,7 @@ export default function Dashboard() {
     }),
     datasets: [{
       data: (data.daily_sales || []).map(p => p.total),
-      borderColor: 'var(--accent)',
+      borderColor: '#16a34a',
       backgroundColor: 'rgba(22,163,74,0.08)',
       fill: true,
       tension: 0.35,
