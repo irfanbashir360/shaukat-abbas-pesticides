@@ -19,10 +19,10 @@
   /* Subtle tints (for badges) */
   --accent-subtle:  rgba(22,163,74,0.12);
   --danger-subtle:  rgba(248,113,113,0.14);
-  --success-subtle: rgba(74,222,128,0.14);
+  --success-subtle: rgba(21,128,61,0.10);
   --warning-subtle: rgba(251,146,60,0.14);
   --info:           #0369a1;
-  --info-subtle:    rgba(56,189,248,0.14);
+  --info-subtle:    rgba(3,105,161,0.10);
 
   /* Backwards-compat aliases (existing pages use these) */
   --bg:             #ffffff;
